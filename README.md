@@ -133,7 +133,7 @@ The services communicate via **REST APIs**, and data consistency is ensured thro
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MariaIsabelGuerrero/enrollment-system-ms-2025.git
+   git clone https://github.com/yacineihaddadene/Enrollment-System.git
    ```
 2. Open in IntelliJ IDEA or VS Code.  
 3. Run Gradle sync to install dependencies.  
@@ -171,7 +171,3 @@ Run all tests using Gradle:
 Test reports will be available in `build/reports/tests/test/index.html`.
 
 ---
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repo, create a feature branch, and submit a pull request.
